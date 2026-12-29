@@ -1,8 +1,6 @@
-
 import cv2
 import mediapipe as mp
 from pathlib import Path
-
 
 # Caminhos dos arquivos
 pasta_projeto = Path(__file__).parent
