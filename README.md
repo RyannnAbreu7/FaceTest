@@ -1,6 +1,6 @@
 # FaceTest — Real-Time Gesture Recognition
 
-A Python computer vision project that detects faces and hand gestures in real time using OpenCV and MediaPipe, applying interactive augmented reality filters through a webcam.
+A Python computer vision project that detects faces and hand gestures in real time using OpenCV and MediaPipe, applying interactive augmented reality filters through a webcam. This project was developed primarily with AI assistance as part of my learning journey in Python and computer vision.
 
 ## Features
 
